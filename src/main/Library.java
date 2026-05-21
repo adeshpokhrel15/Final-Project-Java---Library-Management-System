@@ -91,6 +91,25 @@ public class Library {
         }
     }
 
+    public Book getBookById(String id) {
+        for (Book book : books) {
+            if (book.getBookId().equalsIgnoreCase(id)) {
+                return book;
+            }
+        }
+        return null;
+    }
+
+    public boolean updateBook(String oldId, Book newBook) {
+        for (int i = 0; i < books.size(); i++) {
+            if (books.get(i).getBookId().equalsIgnoreCase(oldId)) {
+                books.set(i, newBook);
+                return true;
+            }
+        }
+        return false;
+    }
+
     // ================== SEARCHING ==================
     public List<Book> linearSearch(String key, String value) {
         List<Book> result = new ArrayList<>();
@@ -105,4 +124,6 @@ public class Library {
         }
         return result;
     }
+
+
 }

@@ -1,1 +1,6 @@
-1	|B|C|20|S
+101|Human Life|Adesh Pokhrel|2001|Science
+102|People we know|Bijay Sharma |2021|Life
+104|How to talk |Anvesha Giri|2014|Story
+105|God we love|Ganga Lama |2005|Fiction
+107|Java for all|Demo Video|2026|Programming
+108|Hello|Hello Brother|2026|Fiction
